@@ -12,6 +12,8 @@ try:
 except:
     pass
 
+import register_datasets  # noqa F401 isort:skip
+
 import copy
 import itertools
 import logging
